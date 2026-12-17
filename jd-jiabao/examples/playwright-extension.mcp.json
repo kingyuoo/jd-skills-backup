@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jd-jiabao-browser": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--extension"]
+    }
+  }
+}

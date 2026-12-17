@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "jd-pingjia-browser": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--browser",
+        "chromium",
+        "--user-data-dir",
+        "/ABSOLUTE/PATH/TO/jd-pingjia/browser-profile"
+      ]
+    }
+  }
+}

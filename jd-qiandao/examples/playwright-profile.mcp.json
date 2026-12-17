@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "playwright-jd": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--user-data-dir",
+        "/Users/you/.jd/qiandao-profile",
+        "--channel",
+        "chrome",
+        "--headless"
+      ]
+    }
+  }
+}

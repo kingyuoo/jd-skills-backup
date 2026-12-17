@@ -1,0 +1,17 @@
+# Codex CLI 浏览器 MCP 配置示例
+# 合并到 ~/.codex/config.toml 或项目根 config.toml，不要覆盖整个文件。
+# 等价快捷命令：codex mcp add jd-pingjia-browser -- npx -y @playwright/mcp@latest --extension
+# 两种方式只选一种，条目名不要重复。
+
+# 方式一：扩展连接现有浏览器（复用日常登录，推荐）
+[mcp_servers.jd-pingjia-browser]
+command = "npx"
+args = ["-y", "@playwright/mcp@latest", "--extension"]
+
+# 方式二：专用配置目录（单独保存京东登录）。与方式一同名互斥，
+# 启用时注释掉方式一，取消下方注释并替换为绝对路径。
+# [mcp_servers.jd-pingjia-browser]
+# command = "npx"
+# args = ["-y", "@playwright/mcp@latest",
+#         "--browser", "chromium",
+#         "--user-data-dir", "/ABSOLUTE/PATH/TO/jd-pingjia/browser-profile"]

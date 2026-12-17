@@ -1,0 +1,3 @@
+# 每天 9:05 跑一次全流程，日志按月归档。
+# crontab -e 后粘入（把路径改成你自己的）：
+5 9 * * * cd /path/to/jd-qiandao && /usr/bin/env node scripts/sign.mjs all >> runs/cron-$(date +\%Y-\%m).log 2>&1

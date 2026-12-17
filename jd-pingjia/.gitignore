@@ -1,0 +1,25 @@
+# 运行产物与账户取证（含个人信息，严禁提交公开仓库）
+runs/
+*.log
+
+# 评价文案与历史记录（可能含个人体验与订单信息）
+history/
+已提交评价.txt
+
+# 本地化配置与凭据
+*.local.*
+mcp.json
+browser-profile/
+.env
+
+# 依赖与编辑器
+node_modules/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统杂项
+Thumbs.db
+.DS_Store
